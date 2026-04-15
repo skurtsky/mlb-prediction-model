@@ -1,0 +1,9 @@
+python-mlb-statsapi>=0.5.26
+pandas>=2.2
+scikit-learn>=1.4
+xgboost>=2.0
+onnx>=1.16
+onnxmltools>=1.12
+skl2onnx>=1.16
+onnxruntime>=1.17
+numpy>=1.26
